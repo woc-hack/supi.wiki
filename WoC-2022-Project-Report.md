@@ -1,7 +1,7 @@
 # SUPI: Sensor Usage Patterns in IoT
 
-**Author1**, *Affiliation1, Country1 and Affiliation2, Country2*, Email
-**Author2**, *Affiliation, Country*, Email
+**Ben Klein**, *Affiliation1, Country1 and Affiliation2, Country2*, Email
+**Abasi-amefon Affia**, *Affiliation, Country*, Email
 
 **Abstract:** SUPI scans for patterns of sensor library usage in IoT projects.
 
@@ -11,7 +11,7 @@
 
 ### 1. Introduction
 
-SUPI is aimed at finding patterns of usage in code targeted at IoT centered device usage. Using WoC we can find usages of sensor libraries in code and report findings on Popularity, Discovery, Reuse, Vulnerabilities, etc. 
+SUPI is aimed at finding patterns of usage in code targeted at IoT-centered device usage. Using WoC we can find usages of sensor libraries in code and report findings on Popularity, Discovery, Reuse, Vulnerabilities, etc. 
 
 ### 2. Methodology
 
