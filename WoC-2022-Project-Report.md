@@ -65,3 +65,6 @@ call apoc.create.addLabels([ id(n) ], [ toString(n.type) ]) yield node return nu
 
 ### References
 
+WoC, Neo4J, NetworkX
+
+https://github.com/utk-se/WorldSyntaxTree
