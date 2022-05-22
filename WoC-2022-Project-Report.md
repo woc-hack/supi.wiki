@@ -27,7 +27,7 @@ Now that we have data on potential programming vulnerabilities, we can report th
 
 1. We found usages of the LoRa.h sensor library Arduino compatible projects. Sample project findings are available [here](#https://github.com/woc-hack/supi/blob/main/data/lora_users.txt) with sample `.ino` files discovered from these projects [here](https://github.com/woc-hack/supi/blob/main/data/ex_lora).
 2. In a sample .ino file for the Arduino compatible code we found a misuse case in the handling of `LoRa.begin()` function
-3. Searching through `.ino` files in our [LoRa.h Arduino compatible projects list](#https://github.com/woc-hack/supi/blob/main/data/lora_users.txt), we found 18 occurrences of similar mistakes.
+3. Searching through `.ino` files in our LoRa.h Arduino compatible projects list, we found [18 occurrences](#https://github.com/woc-hack/supi/blob/main/data/export_1.csv) of similar mistakes.
 4. Created graphs of our findings.
 
 ![](https://github.com/woc-hack/supi/blob/main/img/relationship.png)
