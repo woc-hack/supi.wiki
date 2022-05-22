@@ -29,7 +29,7 @@ Now that we have data on potential programming vulnerabilities, we can report th
 2. In a sample .ino file for the Arduino compatible code we found a misuse case in the handling of `LoRa.begin()` function
 3. Searching through `.ino` files in our [LoRa.h Arduino compatible projects list](#https://github.com/woc-hack/supi/blob/main/data/lora_users.txt), we found 6 occurrences of similar mistakes.
 4. Created graphs of our findings.
-
+![](https://github.com/woc-hack/supi/blob/main/img/relationship.png)
 ### 4. Challenges
 
 1. Issues with Neo4j when labeling functions. We lose data.
@@ -50,7 +50,7 @@ MATCH (n) where n.named = true
 call apoc.create.addLabels([ id(n) ], [ toString(n.type) ]) yield node return null
 ```
 
-![](https://github.com/woc-hack/supi/blob/main/img/relationship.png)
+
 
 
 ### 5. Future Work
