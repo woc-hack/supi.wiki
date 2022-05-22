@@ -41,13 +41,16 @@ TODO
 ```MATCH (n) where n.named = true
 call apoc.create.addLabels([ id(n) ], [ toString(n.lpa) ]) yield node
 //with node//optionallyremove node.lpa
-return node```
+return node 
+```
 
 
 so don't run out of memory storing results:
 
-```MATCH (n) where n.named = true
-call apoc.create.addLabels([ id(n) ], [ toString(n.type) ]) yield node return null```
+```
+MATCH (n) where n.named = true
+call apoc.create.addLabels([ id(n) ], [ toString(n.type) ]) yield node return null
+```
 
 ![](https://github.com/woc-hack/supi/blob/main/img/relationship.png)
 
