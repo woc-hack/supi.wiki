@@ -24,13 +24,16 @@ Now that we have data on potential programming vulnerabilities, we can report th
 ### 3. Preliminary Findings
 
 1. We found usages of the LoRa.h sensor library Arduino compatible projects. Findings are available here [link].
-2. In a sample .ino file for the Arduino compatible code we found a misuse cases in the usage of the LoRa.begin() function
-3. Searching through our file sample we found similar mistakes across our findings  
+2. In a sample .ino file for the Arduino compatible code we found a misuse case in the usage of the LoRa.begin() function
+3. Searching through our file sample we found similar mistakes across our LoRa.h sensor findings  
 4. Created graphs of our findings.
 
 TODO
 
 ### 4. Challenges
+
+1. Issues with Neo4j when labelling functions
+
 
 TODO
 
