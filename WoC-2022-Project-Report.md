@@ -34,7 +34,7 @@ TODO
 
 1. Issues with Neo4j when labeling functions. We lose data.
 
- ![](https://github.com/woc-hack/supi/blob/main/img/before3.jpg)![](https://github.com/woc-hack/supi/blob/main/img/after3.jpg) 
+ ![](https://github.com/woc-hack/supi/blob/main/img/before3.jpg)|![](https://github.com/woc-hack/supi/blob/main/img/after3.jpg) 
 
 2. Crashes the browser
  
@@ -43,12 +43,17 @@ call apoc.create.addLabels([ id(n) ], [ toString(n.lpa) ]) yield node
 //with node//optionallyremove node.lpa
 return node ```
 
+so don't run out of memory storing results:
+``` MATCH (n) where n.named = true
+call apoc.create.addLabels([ id(n) ], [ toString(n.type) ]) yield node return null ```
+ ![](https://github.com/woc-hack/supi/blob/main/img/relationship.png)
+
 TODO
 
 ### 5. Future Work
 
 1. Correlate with CVEs to find vulnerable libraries 
-2. Determine popularity of IoT projects and trace popularity of libraries being used
+2. Determine the popularity of IoT project platforms and trace the popularity of libraries being used
 
 TODO
 
