@@ -33,7 +33,7 @@ TODO
 ### 4. Challenges
 
 1. Issues with Neo4j when labeling functions. We lose data.
-|Before labeling|After labeling |
+|Before labeling|After labeling 
 | ------------- | ------------- | 
 | ![](https://github.com/woc-hack/supi/blob/main/img/before3.jpg)|![](https://github.com/woc-hack/supi/blob/main/img/after3.jpg) |
 
