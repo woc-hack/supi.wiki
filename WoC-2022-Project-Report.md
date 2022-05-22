@@ -1,6 +1,6 @@
 # SUPI: Sensor Usage Patterns in IoT
 
-**Ben Klein**, Email 
+**Ben Klein**, bklein3@vols.utk.edu 
 <!---  *Affiliation1, Country1 and Affiliation2, Country2* --->
 **Abasi-amefon Affia**, amefon.affia@ut.ee 
 <!---*Affiliation, Country*, Email --->
@@ -30,15 +30,13 @@ Now that we have data on potential programming vulnerabilities, we can report th
 3. Searching through `.ino` files in our [LoRa.h Arduino compatible projects list](#https://github.com/woc-hack/supi/blob/main/data/lora_users.txt), we found 6 occurrences of similar mistakes.
 4. Created graphs of our findings.
 
-TODO
-
 ### 4. Challenges
 
 1. Issues with Neo4j when labeling functions. We lose data.
 
  ![](https://github.com/woc-hack/supi/blob/main/img/before3.jpg)|![](https://github.com/woc-hack/supi/blob/main/img/after3.jpg) 
 
-2. Crashes the browser
+2. Large dataset crashes the browser while returning results
  
 ```MATCH (n) where n.named = true
 call apoc.create.addLabels([ id(n) ], [ toString(n.lpa) ]) yield node
@@ -46,9 +44,7 @@ call apoc.create.addLabels([ id(n) ], [ toString(n.lpa) ]) yield node
 return node 
 ```
 
-
-so don't run out of memory storing results:
-
+So we had to work around the lack of Neo4J labelling with our own query:
 ```
 MATCH (n) where n.named = true
 call apoc.create.addLabels([ id(n) ], [ toString(n.type) ]) yield node return null
