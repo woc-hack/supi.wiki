@@ -33,10 +33,16 @@ TODO
 ### 4. Challenges
 
 1. Issues with Neo4j when labeling functions. We lose data.
-|Before labeling             |  After labeling
-|----------------------------|----------------------------|
-|![](https://github.com/woc-hack/supi/blob/main/pic/before3.jpg)  |  ![](https://github.com/woc-hack/supi/blob/main/pic/after3.jpg)|
+|Before labeling|After labeling |
+| ------------- | ------------- | 
+| ![](https://github.com/woc-hack/supi/blob/main/pic/before3.jpg)|![](https://github.com/woc-hack/supi/blob/main/pic/after3.jpg) |
 
+2. Crashes the browser
+ 
+```MATCH (n) where n.named = true
+call apoc.create.addLabels([ id(n) ], [ toString(n.lpa) ]) yield node
+//with node//optionallyremove node.lpa
+return node ```
 
 TODO
 
