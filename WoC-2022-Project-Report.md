@@ -1,7 +1,7 @@
 # SUPI: Sensor Usage Patterns in IoT
 
-**Ben Klein**, *Affiliation1, Country1 and Affiliation2, Country2*, Email
-**Abasi-amefon Affia**, *Affiliation, Country*, Email
+**Ben Klein**, Email <!---  *Affiliation1, Country1 and Affiliation2, Country2* --->
+**Abasi-amefon Affia**, amefon.affia@ut.ee <!---*Affiliation, Country*, Email --->
 
 **Abstract:** SUPI scans for patterns of sensor library usage in IoT projects.
 
@@ -23,7 +23,7 @@ Now that we have data on potential programming vulnerabilities, we can report th
 
 ### 3. Preliminary Findings
 
-1. We found usages of the LoRa.h sensor library Arduino compatible projects. Findings are available [here](#https://github.com/woc-hack/supi/blob/main/data/lora_users.txt) with sample `.ino` files [here](https://github.com/woc-hack/supi/blob/main/data/ex_lora).
+1. We found usages of the LoRa.h sensor library Arduino compatible projects. Sample project findings are available [here](#https://github.com/woc-hack/supi/blob/main/data/lora_users.txt) with sample `.ino` files discovered from these projects [here](https://github.com/woc-hack/supi/blob/main/data/ex_lora).
 2. In a sample .ino file for the Arduino compatible code we found a misuse case in the handling of `LoRa.begin()` function
 3. Searching through `.ino` files in our [LoRa.h Arduino compatible projects list](#https://github.com/woc-hack/supi/blob/main/data/lora_users.txt), we found 6 occurrences of similar mistakes.
 4. Created graphs of our findings.
@@ -54,15 +54,13 @@ call apoc.create.addLabels([ id(n) ], [ toString(n.type) ]) yield node return nu
 
 ![](https://github.com/woc-hack/supi/blob/main/img/relationship.png)
 
-TODO
 
 ### 5. Future Work
 
 1. Correlate with CVEs to find vulnerable libraries 
 2. Determine the popularity of IoT project platforms and trace the popularity of libraries being used
 
-TODO
+
 
 ### References
 
-TODO
