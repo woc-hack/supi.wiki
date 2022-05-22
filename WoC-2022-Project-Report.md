@@ -1,7 +1,9 @@
 # SUPI: Sensor Usage Patterns in IoT
 
-**Ben Klein**, Email <!---  *Affiliation1, Country1 and Affiliation2, Country2* --->
-**Abasi-amefon Affia**, amefon.affia@ut.ee <!---*Affiliation, Country*, Email --->
+**Ben Klein**, Email 
+<!---  *Affiliation1, Country1 and Affiliation2, Country2* --->
+**Abasi-amefon Affia**, amefon.affia@ut.ee 
+<!---*Affiliation, Country*, Email --->
 
 **Abstract:** SUPI scans for patterns of sensor library usage in IoT projects.
 
